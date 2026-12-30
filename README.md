@@ -11,7 +11,7 @@ pnpm install
 ## crear nodo
 
 ```bun
-orbitdb-node.js --nodo NODO --claves NODO.JSON
+bun orbitdb-node.js --nodo NODO --claves NODO.JSON
 ```
 
 La carpeta "NODO" es tu nodo ipfs+orbitdb
@@ -20,10 +20,10 @@ El archivo "NODO.JSON" son las llaves privadas del dueño del nodo, depende de N
 ## crear base de datos o tabla (como quieras verlo)
 
 ```bun
-orbitdb-bd.js --nodo NODO --claves NODO.JSON --nombre tabla1 --tipo events --ac ipfs >> tablas.txt
+bun orbitdb-bd.js --nodo NODO --claves NODO.JSON --nombre tabla1 --tipo events --ac ipfs >> tablas.txt
 ```
 ```bun
-orbitdb-bd.js --nodo NODO --claves NODO.JSON --nombre tabla2 --tipo documents --ac orbitdb >> tablas.txt
+bun orbitdb-bd.js --nodo NODO --claves NODO.JSON --nombre tabla2 --tipo documents --ac orbitdb >> tablas.txt
 ```
 
 `"--nombre tabla1 --tipo events"` es igual a `"await orbitdb.open('tabla1', {type: 'events', AccessController: IPFSAccessController({ write: OWNER })});"`
@@ -47,19 +47,19 @@ orbitdb es igual a OrbitDBAccessController
 ## conceder permiso a otro nodo en el momento de la creacion de la base de datos
 
 ```bun
-orbitdb-bd.js --nodo NODO --claves NODO.JSON --nombre tabla1 --tipo events --ac ipfs --id asdbfsdf... >> tablas.txt
+bun orbitdb-bd.js --nodo NODO --claves NODO.JSON --nombre tabla1 --tipo events --ac ipfs --id asdbfsdf... >> tablas.txt
 ```
 ```bun
-orbitdb-bd.js --nodo NODO --claves NODO.JSON --nombre tabla2 --tipo documents --ac orbitdb --id asdbfsdf... >> tablas.txt
+bun orbitdb-bd.js --nodo NODO --claves NODO.JSON --nombre tabla2 --tipo documents --ac orbitdb --id asdbfsdf... >> tablas.txt
 ```
 
 o a varios nodos
 
 ```bun
-orbitdb-bd.js --nodo NODO --claves NODO.JSON --nombre tabla1 --tipo events --ac ipfs --id asdbfsdf... --id asrbfsdf... >> tablas.txt
+bun orbitdb-bd.js --nodo NODO --claves NODO.JSON --nombre tabla1 --tipo events --ac ipfs --id asdbfsdf... --id asrbfsdf... >> tablas.txt
 ```
 ```bun
-orbitdb-bd.js --nodo NODO --claves NODO.JSON --nombre tabla2 --tipo documents --ac orbitdb --id asdbfsdf... --id asrbfsdf... >> tablas.txt
+bun orbitdb-bd.js --nodo NODO --claves NODO.JSON --nombre tabla2 --tipo documents --ac orbitdb --id asdbfsdf... --id asrbfsdf... >> tablas.txt
 ```
 
 
