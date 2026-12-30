@@ -27,7 +27,7 @@ orbitdb-bd.js --nodo NODO --claves NODO.JSON --nombre tabla2 --tipo documents --
 ```
 
 `"--nombre tabla1 --tipo events"` es igual a `"await orbitdb.open('tabla1', {type: 'events', AccessController: IPFSAccessController({ write: OWNER })});"`
-`"--nombre tabla2 --tipo documents"` es igual a `"await orbitdb.open('tabla1', {type: 'documents' AccessController: OrbitDBAccessController({ write: OWNER })});"`
+`"--nombre tabla2 --tipo documents"` es igual a `"await orbitdb.open('tabla2', {type: 'documents' AccessController: OrbitDBAccessController({ write: OWNER })});"`
 
 
 ipfs es igual a IPFSAccessController
