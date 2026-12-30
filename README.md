@@ -37,7 +37,7 @@ ipfs es igual a IPFSAccessController
 
 orbitdb es igual a OrbitDBAccessController
 
-* solo el debido y los nodos autorizados pueden escribir
+* solo el dueño y los nodos autorizados pueden escribir
 * expone grant/revoke para dar y quitar permisos de escritura a un nodo por su id de identidad
 * los nodos autorizados no pueden llamar revoke contra el dueño
 * los nodos autorizados no pueden llamar revoke contra si mismos
